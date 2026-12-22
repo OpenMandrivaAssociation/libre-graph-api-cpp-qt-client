@@ -13,6 +13,7 @@ License:        Apache-2.0
 URL:            https://owncloud.dev/libre-graph-api/
 Source:         https://github.com/owncloud/libre-graph-api-cpp-qt-client/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
 
+BuildRequires:  make
 BuildRequires:  cmake
 BuildRequires:  cmake(Qt6Core)
 BuildRequires:  cmake(Qt6Gui)
