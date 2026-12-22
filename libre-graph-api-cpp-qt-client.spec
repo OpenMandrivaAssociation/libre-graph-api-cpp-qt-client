@@ -7,7 +7,7 @@
 
 Name:           libre-graph-api-cpp-qt-client
 Version:        1.0.4
-Release:        2
+Release:        3
 Summary:        Libre Graph Cloud Collaboration API
 License:        Apache-2.0
 URL:            https://owncloud.dev/libre-graph-api/
